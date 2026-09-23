@@ -1,16 +1,22 @@
-package com.mycom.aispringboot.DTO.response;
+package com.mycom.aispringboot.dto.response;
 
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+
+import lombok.Builder;
 import lombok.Data;
 
 @Data
+@Builder
 public class UserLoginResponseDTO {
     private String token;
     private String roleType;
     private UserDetailResponseDTO userInfo;
 
+    @Builder
     @Data
     public static class UserDetailResponseDTO {
-        private Long Id;
+        private Long id;
         private String username;
         private String email;
         private String nickname;
@@ -18,12 +24,13 @@ public class UserLoginResponseDTO {
         private String phone;
         private Integer gender;
         private String genderDisplayName;
+        private LocalDate birthday;
         private Integer userType;
         private String userTypeDisplayName;
         private Integer status;
         private String statusDisplayName;
         private String displayName;
-        private String createdAt;
-        private String updatedAt;
+        private LocalDateTime createdAt;
+        private LocalDateTime updatedAt;
     }
 }

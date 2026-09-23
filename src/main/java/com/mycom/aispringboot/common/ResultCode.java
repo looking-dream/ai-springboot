@@ -1,5 +1,8 @@
 package com.mycom.aispringboot.common;
 
+import lombok.Getter;
+
+@Getter
 public enum ResultCode {
     // 枚举类的第一项必须要是枚举项
     SUCCESS("200", "操作成功"),
@@ -41,13 +44,5 @@ public enum ResultCode {
     ResultCode(String code, String msg) {
         this.code = code;
         this.msg = msg;
-    }
-
-    public String getCode() {
-        return code;
-    }
-
-    public String getMsg() {
-        return msg;
     }
 }

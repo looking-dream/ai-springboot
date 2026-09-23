@@ -29,10 +29,11 @@ public class Result<T> {
         return result;
     }
 
-    public static <T> Result<T> error(String code,String msg,T data) {
+    public static <T> Result<T> error(String code, String msg, T data) {
         Result<T> result = new Result<>();
         result.setCode(code);
         result.setMsg(msg);
+        result.setData(data);
         return result;
     }
 }

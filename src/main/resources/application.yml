@@ -3,6 +3,24 @@ spring:
     url: jdbc:mysql://localhost:3306/mental_health_assistant?useSSL=false&serverTimezone=UTC
     username: root
     password: 123456
+  ai:
+    openai:
+      chat:
+        options:
+          model: step-3.7-flash
+          tool-calling:
+            enabled: true
+        completions-path: /v1/chat/completions
+      api-key: 67S0Qm8FgJSRKCwWlbt351okexansHr6fuT66FkaWIjReeuUcAokXU2Tw7gqk22jD
+      base-url: https://api.stepfun.com
 # 服务器配置
 server:
-  port: 1236
+  port: 8080
+
+# JWT配置
+jwt:
+  secret: MySecretKeyForJWT2025!@#$%^&*()_+SecureKeyHere
+  expiration: 86400000  # 24小时（毫秒）
+  refresh-expiration: 604800000  # 7天（毫秒）
+  header: Authorization  # token头部名称
+  token-prefix: "Bearer "  # token前缀

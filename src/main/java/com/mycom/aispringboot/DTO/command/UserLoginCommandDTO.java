@@ -1,11 +1,11 @@
-package com.mycom.aispringboot.DTO.command;
+package com.mycom.aispringboot.dto.command;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 import lombok.Data;
 
 @Data
-public class UserLoginCommandDTO {
+public class UserLoginCommandDto {
     @NotBlank(message = "用户名或邮箱不能为空")
     @Size(max = 100, message = "用户名或邮箱长度不能超过100个字符")
     private String username;

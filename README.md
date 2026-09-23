@@ -1,2 +1,2 @@
 # ai-springboot
-练手的Java项目
+基于SpringAi的AI对话项目
